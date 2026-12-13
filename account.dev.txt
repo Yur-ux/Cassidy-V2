@@ -1,7 +1,7 @@
 [
   {
     "domain": ".facebook.com",
-    "expirationDate": 1831713864.404157,
+    "expirationDate": 1831738706.674965,
     "hostOnly": false,
     "httpOnly": true,
     "name": "datr",
@@ -79,7 +79,7 @@
   },
   {
     "domain": ".facebook.com",
-    "expirationDate": 1831714068.730786,
+    "expirationDate": 1831738704.859645,
     "hostOnly": false,
     "httpOnly": true,
     "name": "pas",
@@ -92,7 +92,7 @@
   },
   {
     "domain": ".facebook.com",
-    "expirationDate": 1802338071,
+    "expirationDate": 1802362706,
     "hostOnly": false,
     "httpOnly": false,
     "name": "vpd",
@@ -118,7 +118,7 @@
   },
   {
     "domain": ".facebook.com",
-    "expirationDate": 1804930068.730251,
+    "expirationDate": 1804954704.858977,
     "hostOnly": false,
     "httpOnly": true,
     "name": "fr",
@@ -127,24 +127,11 @@
     "secure": true,
     "session": false,
     "storeId": "0",
-    "value": "0pLalhizzyHiwN1U2.AWcSFAsO6zEu9s7QtFQlFV-e-0CIIqtSpO6IGd_vof6Gm_2nV0E.Bqf6Ac..AAA.0.0.BrHmUU.AWc1AhNVM1pulPbV1-p6NBnocnE"
+    "value": "0pLalhizzyHiwN1U2.AWdCHYTujwP0U4oJdl1g1njI8l9UngNadcY3lqjf0HvfSzjXB18.Bqf6Ac..AAA.0.0.BrHsVQ.AWdTef55vm39WGIBdW8oAuAYBwA"
   },
   {
     "domain": ".facebook.com",
-    "expirationDate": 1828690071,
-    "hostOnly": false,
-    "httpOnly": false,
-    "name": "fbl_st",
-    "path": "/",
-    "sameSite": "strict",
-    "secure": true,
-    "session": false,
-    "storeId": "0",
-    "value": "100717109%3BT%3A29952567"
-  },
-  {
-    "domain": ".facebook.com",
-    "expirationDate": 1804930071,
+    "expirationDate": 1804954705,
     "hostOnly": false,
     "httpOnly": false,
     "name": "wl_cbv",
@@ -153,6 +140,19 @@
     "secure": true,
     "session": false,
     "storeId": "0",
-    "value": "v2%3Bclient_version%3A3393%3Btimestamp%3A1797154069"
+    "value": "v2%3Bclient_version%3A3393%3Btimestamp%3A1797178705"
+  },
+  {
+    "domain": ".facebook.com",
+    "expirationDate": 1828714706,
+    "hostOnly": false,
+    "httpOnly": false,
+    "name": "fbl_st",
+    "path": "/",
+    "sameSite": "strict",
+    "secure": true,
+    "session": false,
+    "storeId": "0",
+    "value": "101229340%3BT%3A29952978"
   }
 ]
